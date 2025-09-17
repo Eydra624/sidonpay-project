@@ -1,0 +1,241 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: 0px;
+}
+
+:root {
+   --primary:  #cbfaaa;
+   --secondary: rgb(77, 112, 53);
+   --light: rgb(248, 241, 241);
+}
+
+.dashboard {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    margin: 12px;
+}
+
+.left {
+    padding: 15px; 
+    border: 1px solid black;
+    margin-right: 5px;
+    background-color: var(--primary);
+} 
+
+.left .logo {
+    display: flex;
+    }
+
+.left .logo h2 {
+margin-left: 10px;
+    }
+
+.left .side-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.left .side-list h3 {
+margin-top: 20px;
+}
+
+ .left .side-list div {
+    margin-top: 15px;
+ }
+
+ .left .side-list div a {
+    text-decoration: none;
+        margin-left: 5px;
+    }
+
+.left .down-list {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+}
+
+ .left .down-list div {
+    margin-top: 15px;
+ }
+
+ .left .down-list div a {
+    text-decoration: none;
+    margin-left: 5px;
+    }
+
+.center {
+    border: 1px solid black;
+    padding: 50px;
+    padding-top: 15px;
+}
+
+.center .head {
+    margin-bottom: 20px;
+}
+
+.center .sub-head {
+border-top: 1px solid black;
+border-right: 1px solid black;
+padding-right: 20px;
+}
+
+.center .sub-head .sub {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.center .sub-head .sub a {
+    text-decoration: none;
+    padding: 4px 10px;
+    background-color: var(--secondary);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.center .sub-head .sub a:hover {
+    font-weight: bold;
+}
+
+.center .sub-head h4 {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.center .sub-head p {
+        margin-bottom: 15px;
+        font-size: 15px;
+}
+
+.center .sub-head .trans-chart {
+display: flex;
+}
+
+.center .three {
+    display: flex;
+    gap: 10px;
+}
+
+.center .three .update {
+background-color: var(--primary);
+}
+
+.center .three .update a {
+    text-decoration: none;
+}
+
+.center .three .update h3 {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.center .three div {
+border: 1px solid black;
+border-radius: 5px;
+padding: 15px;
+}
+
+.center .three div h2 {
+    margin-top: 15px;
+}
+.center .three div .digit {
+    margin-top: 40px;
+}
+
+.center .transact {
+    padding: 20px;
+    padding-top: 5px;
+    margin-top: 20px;
+    width: 50%;
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: var(--light);
+}
+
+.center .transact h4 {
+    margin-bottom: 20px;
+}
+
+.center .transact .transact-box .box {
+    display: flex;
+    margin-bottom: 10px;
+    justify-content: space-between;
+}
+
+.center .transact .transact-box .box .first-box {
+    display: flex;
+}
+
+.center .transact .transact-box .box .first-box div {
+    margin-left: 5px;
+    }
+
+.right {
+    padding: 15px; 
+    flex: 1;
+    margin-left: 5px;
+}
+
+.right .stat {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 1px solid grey;
+}
+
+.right  .stat h4 {
+    color: var(--secondary);
+}
+
+.right .stat div {
+margin-bottom: 10px;
+}
+
+.right .sales-report {
+margin-top: 20px;
+padding: 20px;
+border: 1px solid black;
+border-radius: 5px;
+}
+
+.import h2 {
+   color: var(--secondary);
+   margin: 20px 0px;
+}
+
+.import h3 {
+   margin: 20px 20px;
+}
+
+.import {
+    padding-left: 20px;
+}
+
+.import form {
+   margin-bottom: 20px;
+   width: 70%;
+}
+
+.import form label {
+margin-right: 10px;
+}
+
+.import button {
+    background-color: var(--secondary);
+    padding: 7px;
+    color: white;
+    border-radius: 5px;
+    margin-left: 15px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.import button:hover {
+    font-weight: bold;
+}
+#error {
+    color: red;
+}
